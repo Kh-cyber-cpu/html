@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box shadow and text shadow</title>
+    <style>
+        h1{
+            text-shadow: 2px 3px;
+        }
+        .container{
+            display: flex;
+
+        }
+        .card{
+           /*border: 2px solid red;*/
+            background-color: burlywood;
+            padding: 23px 12px;
+            margin:23px 12px;
+
+            /*bax-shadow: offset-x offset-y color;*/
+            /*box-shadow: offset-x offset-y blur-radius color;*/
+            /*box-shadow: offset-x offset-y blur-radius spread-radius color;*/
+
+           /* box-shadow: 10px 13px green;*/
+           /* box-shadow: -10px -13px green;*/
+           /*box-shadow: 7px 5px 10px green;*/
+           /* box-shadow: -7px -5px 10px green;*/
+           /*  box-shadow: -7px -5px 10px 34px green;*/
+           /*box-shadow: -7px -5px 10px 34px rgba(165, 92, 92, 0.5);*/
+
+           /*box-shadow: inset 3px 5px green;*/
+
+           box-shadow: 3px 5px green, 4px 6px red;
+            
+       
+        }
+        h2{
+            /*text-shadow:2px 2px red;*/
+            text-shadow: 0 0 3px #7312ee, 0 0 5px #020503 ;
+        }
+        h3{
+            text-shadow: 2px 3px 2px skyblue;
+        }
+        h4{
+            text-shadow: 2px 2px 5px #898b7d;
+
+        }
+        h5{
+          /*  color: white;
+            text-shadow: 1px 1px 2px black, 0 0 25px blue, 0 0 5px darkblue;  */
+            color:coral;
+            text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
+        }
+    </style>
+</head>
+<body>
+    <h5>Heading</h5>
+    <h1>Text-shadow effect</h1>
+    <h2>heading-2</h2>
+    <h3>text-shadow effect</h3>
+    <h4>heading-4</h4>
+    <div class="container">
+        <div class="card" id="card-1">
+            <h2>card-1</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. In, alias necessitatibus. Esse impedit mollitia velit dolore nemo vero. A adipisci iure itaque voluptas doloremque hic 
+             doloribus quidem enim deleniti modi.</p>
+        </div >
+        <div class="card" id="card-2">
+            <h2>card-2</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Facere officia officiis quaerat? Assumenda, ut animi. Asperiores officiis quo minima similique illum et natus ut eveniet
+              vero autem, enim ipsam repellendus.</p>
+        </div>
+        <div class="card" id="card-3">
+           <h2> card-3</h2>
+           <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ab fugiat odit cum aut cupiditate delectus laborum sed nesciunt provident incidunt impedit dolorem ad, omnis beatae
+             distinctio consequatur praesentium illum corporis?</p>
+        </div>
+    </div>
+    
+</body>
+</html>

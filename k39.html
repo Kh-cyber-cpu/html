@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>js Events</title>
+</head>
+<style>
+ #btn{
+    padding: 10px 14px;
+    background-color: red;
+    border: 2px solid black;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+ }
+
+
+</style>
+<body>
+    <!--Browser events:
+    click
+    contextmenu
+    mouseover/mouseout
+    mousedown/mouseup
+    mousemove
+
+
+    submit
+    focus
+    DOMContentLoaded
+
+    transitionend -->
+
+
+    <div class="container">
+    <h1>This is my heading</h1>
+    <p id = "para">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Adipisci sequi distinctio laboriosam quis cum ab a animi velit, quaerat molestias quas esse vero minus eaque assumenda. Tenetur ducimus velit
+    praesentium dolorem error aut natus distinctio recusandae quibusdam hic, fugit sunt id eveniet, neque et soluta? Eius ex blanditiis autem cum architecto aliquam corrupti atque dignissimos. Ex neque
+    sapiente, cum praesentium saepe quia, magni numquam optio odit error ut fuga provident culpa rem modi fugiat quos adipisci, perferendis odio eveniet. Aliquam, architecto. Voluptas dicta fuga impedit,
+    esse tempora, incidunt veritatis laborum cum dolorum quas quidem. Temporibus laborum autem esse, voluptatem vel dolor exercitationem pariatur amet, soluta nisi dolores dolorum. Adipisci placeat maiores
+    ab, libero quasi error voluptas eius! Voluptatem, ullam. Rerum, quae consectetur dicta vero eum, vitae facere voluptates harum excepturi sunt eligendi delectus quas neque eveniet rem. Eos molestiae, 
+    nulla blanditiis et iure maxime odio nobis vitae deleniti suscipit culpa est similique sint ex earum sit quod. Neque harum quidem perferendis quia, impedit eos excepturi dolore quas voluptate hic quae
+    maiores porro exercitationem nisi dolor labore, optio corporis! Quidem corporis et odit voluptates tempore, nam modi distinctio earum! Eveniet et voluptatum temporibus accusantium amet reiciendis hic
+    , tenetur corporis non eaque harum autem vel dolorum quaerat perferendis saepe magnam voluptate ipsum laudantium. Nesciunt, iste. Quasi molestiae accusamus, dolor harum incidunt laudantium provident
+    nihil ad.</p>
+    </div>
+    <button id="btn" onclick="toogleHide()">show/hide</button>
+    <script>
+           let para = document.getElementById('para');
+           para.addEventListener('mouseover', function run(){
+            console.log('Mouse Inside')
+           });
+
+
+           para.addEventListener('mouseout', function run(){
+            console.log('Mouse now went Outside')
+           })
+
+
+
+
+
+
+
+           function toogleHide(){
+           let btn = document.getElementById('btn');
+           let para = document.getElementById('para');
+           if(para.style.display != 'none'){
+              para.style.display = 'none';
+           }
+           else{
+            para.style.display = 'block';
+           }
+          
+          
+            
+
+        }
+    </script>
+</body>
+</html>
